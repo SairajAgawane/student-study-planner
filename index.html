@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A focused study planner for students." />
+    <title>StudyFlow — Student Study Planner</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <a class="brand" href="#dashboard" aria-label="StudyFlow home">
+          <span class="brand-mark">✦</span>
+          <span>Study<span>Flow</span></span>
+        </a>
+        <div class="profile-card">
+          <div class="avatar">AS</div>
+          <div><strong>Alex Smith</strong><small>Computer Science</small></div>
+          <button class="icon-button" aria-label="Open profile menu">•••</button>
+        </div>
+        <nav class="main-nav" aria-label="Main navigation">
+          <p class="nav-label">Workspace</p>
+          <a class="nav-item active" href="#dashboard" data-view="dashboard"><span>⌂</span> Dashboard</a>
+          <a class="nav-item" href="#subjects" data-view="subjects"><span>◈</span> Subjects</a>
+          <a class="nav-item" href="#tasks" data-view="tasks"><span>✓</span> My tasks <b>6</b></a>
+          <a class="nav-item" href="#planner" data-view="planner"><span>▦</span> Study planner</a>
+          <a class="nav-item" href="#progress" data-view="progress"><span>◔</span> Progress</a>
+          <p class="nav-label">Personal</p>
+          <a class="nav-item" href="#settings" data-view="settings"><span>⚙</span> Settings</a>
+        </nav>
+        <div class="sidebar-tip"><span>☀</span><strong>Small steps add up.</strong><p>Keep your streak going today.</p></div>
+        <button class="nav-item sidebar-logout"><span>↪</span> Log out</button>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <button class="menu-toggle icon-button" id="menu-toggle" aria-label="Toggle navigation">☰</button>
+          <div class="breadcrumb"><span>Workspace</span><b>/</b><strong id="page-name">Dashboard</strong></div>
+          <div class="top-actions"><button class="icon-button" aria-label="Search">⌕</button><button class="icon-button notification" aria-label="Notifications">♧<i></i></button><div class="mini-avatar">AS</div></div>
+        </header>
+
+        <section class="page-view" id="dashboard-view" data-page="dashboard">
+          <div class="page-heading"><div><p class="eyebrow">MONDAY, 12 AUGUST 2024</p><h1>Good morning, Alex <span>✦</span></h1><p class="muted">A little progress every day makes a big difference.</p></div><button class="primary-button" data-action="new-task">＋ New task</button></div>
+          <div class="stat-grid"><article class="stat-card accent-blue"><div class="stat-icon">✓</div><span>Tasks completed</span><strong>12 <small>/ 18</small></strong><em>↑ 18% this week</em><div class="progress-line"><i style="width:67%"></i></div></article><article class="stat-card accent-purple"><div class="stat-icon">◷</div><span>Study time</span><strong>8h 40m</strong><em>↑ 12% this week</em><div class="progress-line"><i style="width:58%"></i></div></article><article class="stat-card accent-yellow"><div class="stat-icon">♨</div><span>Current streak</span><strong>7 days</strong><em>Best: 14 days</em><div class="streak-dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article><article class="stat-card accent-green"><div class="stat-icon">◒</div><span>Overall progress</span><strong>68%</strong><em>Keep it up!</em><div class="progress-line"><i style="width:68%"></i></div></article></div>
+          <div class="content-grid"><article class="panel today-panel"><div class="panel-heading"><div><h2>Today’s focus</h2><p class="muted">3 tasks planned for today</p></div><a href="#tasks" data-view="tasks">View all <span>→</span></a></div><div class="task-list"><label class="task-row"><input type="checkbox" /><span class="checkmark"></span><span class="task-copy"><strong>Review calculus integration</strong><small>Mathematics · 45 min</small></span><span class="priority high">High</span></label><label class="task-row"><input type="checkbox" checked /><span class="checkmark"></span><span class="task-copy"><strong class="done">Read chapter 4: Algorithms</strong><small>Computer Science · 60 min</small></span><span class="priority medium">Medium</span></label><label class="task-row"><input type="checkbox" /><span class="checkmark"></span><span class="task-copy"><strong>Prepare biology flashcards</strong><small>Biology · 30 min</small></span><span class="priority low">Low</span></label></div><button class="add-task-button" data-action="new-task">＋ Add a task</button></article><article class="panel week-panel"><div class="panel-heading"><div><h2>This week</h2><p class="muted">12 — 18 August</p></div><button class="icon-button">•••</button></div><div class="week-chart"><div class="chart-labels"><span>4h</span><span>3h</span><span>2h</span><span>1h</span><span>0</span></div><div class="chart-area"><div class="grid-line"></div><div class="grid-line"></div><div class="grid-line"></div><div class="grid-line"></div><div class="bars"><div><i style="height:42%"></i><small>Mon</small></div><div><i style="height:68%"></i><small>Tue</small></div><div><i style="height:54%"></i><small>Wed</small></div><div class="today-bar"><i style="height:82%"></i><small>Thu</small></div><div><i style="height:30%"></i><small>Fri</small></div><div><i style="height:18%"></i><small>Sat</small></div><div><i style="height:10%"></i><small>Sun</small></div></div></div></div><div class="chart-footer"><span><i class="legend-dot"></i> Study hours</span><strong>8h 40m total</strong></div></article></div>
+          <div class="section-heading"><div><h2>Your subjects</h2><p class="muted">Keep an eye on your progress</p></div><a href="#subjects" data-view="subjects">See all subjects <span>→</span></a></div><div class="subject-grid"><article class="subject-card math"><div class="subject-top"><span class="subject-symbol">∫</span><span class="subject-menu">•••</span></div><strong>Mathematics</strong><small>4 of 6 tasks complete</small><div class="subject-progress"><i style="width:72%"></i></div><b>72%</b></article><article class="subject-card science"><div class="subject-top"><span class="subject-symbol">⌬</span><span class="subject-menu">•••</span></div><strong>Biology</strong><small>3 of 5 tasks complete</small><div class="subject-progress"><i style="width:60%"></i></div><b>60%</b></article><article class="subject-card code"><div class="subject-top"><span class="subject-symbol">&lt;/&gt;</span><span class="subject-menu">•••</span></div><strong>Computer Science</strong><small>5 of 7 tasks complete</small><div class="subject-progress"><i style="width:78%"></i></div><b>78%</b></article><article class="subject-card add-subject" data-action="add-subject"><span>＋</span><strong>Add subject</strong><small>Organize a new subject</small></article></div>
+        </section>
+        <section class="page-view hidden" id="generic-view" data-page="generic"><div class="page-heading"><div><p class="eyebrow">STUDYFLOW</p><h1 id="generic-title">Subjects</h1><p class="muted">This workspace is ready for the next implementation phase.</p></div><button class="primary-button" data-action="new-task">＋ New task</button></div><div class="panel placeholder-panel"><div class="empty-illustration">✦</div><h2 id="generic-heading">Your subjects will appear here</h2><p class="muted">The UI foundation is in place. Subject and task interactions are planned for Phase 2.</p><button class="secondary-button" data-action="add-subject">＋ Add subject</button></div></section>
+      </main>
+    </div>
+    <div class="modal-backdrop hidden" id="task-modal"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="modal-close" data-action="close-modal" aria-label="Close">×</button><p class="eyebrow">QUICK CAPTURE</p><h2 id="modal-title">Add a study task</h2><p class="muted">Task creation becomes active in Phase 2. This form previews the planned experience.</p><label>Task name<input placeholder="e.g. Review lecture notes" /></label><div class="form-row"><label>Subject<select><option>Mathematics</option><option>Biology</option><option>Computer Science</option></select></label><label>Priority<select><option>Medium</option><option>High</option><option>Low</option></select></label></div><button class="primary-button full" data-action="close-modal">Save task</button></div></div>
+    <script src="app.js"></script>
+  </body>
+</html>
